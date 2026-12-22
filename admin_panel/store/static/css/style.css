@@ -129,14 +129,16 @@ body {
 .hero-image {
     width: 420px;
     height: 280px;
-    background-color: #ead9cb;
     border-radius: 12px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    overflow: hidden;
 }
 
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
 .hero-image span {
     font-size: 48px;
     font-weight: bold;
@@ -211,13 +213,19 @@ h2 {
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
 }
 
-.product-image {
+product-image {
+    width: 100%;
     height: 180px;
     border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .product-image span {
@@ -348,4 +356,4 @@ h2 {
 
     .products {
         padding: 40px 0;}
-    }
+    }F
